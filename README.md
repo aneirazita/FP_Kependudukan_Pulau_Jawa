@@ -21,7 +21,8 @@ Sumber: Badan Pusat Statistik (BPS)
 ## Isi Repository
 | File / Folder | Keterangan |
 |---|---|
-| `FP_Kependudukan_Pulau_Jawa.ipynb` | Kode analisis lengkap (sudah dijalankan, output tersimpan) |
+| `Hasil_Analisis.ipynb` | Kode analisis lengkap (Jupyter Notebook) |
+| `DPJ.py` | Dashboard interaktif Streamlit (peta sebaran, proyeksi, kelompok wilayah & simulasi prediksi) |
 | `Penduduk_Laki_Perempuan_Pulau_Jawa_2020_2026.xlsx` | Dataset |
 | `output_jawa/` | Grafik (PNG) dan tabel hasil (CSV) yang dihasilkan notebook |
 | `laporan/` | Laporan final project (PDF) |
@@ -44,6 +45,11 @@ Sumber: Badan Pusat Statistik (BPS)
 ## Cara Menjalankan
 ```bash
 pip install -r requirements.txt
-jupyter notebook FP_Kependudukan_Pulau_Jawa.ipynb
+
+# Notebook analisis
+jupyter notebook Hasil_Analisis.ipynb
+
+# Dashboard Streamlit
+streamlit run DPJ.py
 ```
-Pastikan file dataset berada di folder yang sama dengan notebook.
+Pastikan file dataset berada di folder yang sama dengan notebook dan `DPJ.py`.
